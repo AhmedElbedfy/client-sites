@@ -1,0 +1,79 @@
+/* New Hero Section with Image */
+#hero {
+    min-height: 100vh; /* Full viewport height */
+    background: linear-gradient(45deg, #278bf6, #0163cb); /* Gradient background */
+    color: #fff;
+    padding: 60px 20px;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+#hero h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+#hero p.lead {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+#hero .btn {
+    font-size: 1.1rem;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+#hero img {
+    max-width: 250px; /* Set a max width for the image */
+    border: 5px solid #fff; /* Add a white border around the image */
+    border-radius: 50%; /* Make the image circular */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a subtle shadow for depth */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+
+    #hero h2 {
+        font-size: 1.5rem;
+    }
+
+    #hero p.lead {
+        font-size: 1rem;
+    }
+
+    #hero .btn {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+
+    #hero img {
+        max-width: 200px; /* Reduce the image size on smaller screens */
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero h2 {
+        font-size: 1.25rem;
+    }
+
+    #hero p.lead {
+        font-size: 0.9rem;
+    }
+
+    #hero img {
+        max-width: 150px; /* Further reduce the image size on extra small screens */
+    }
+}

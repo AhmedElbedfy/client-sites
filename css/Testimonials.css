@@ -1,0 +1,5 @@
+/* Testimonials & Services */
+#testimonials .card,
+#services .card {
+    margin-bottom: 30px; /* Add margin to separate testimonial cards */
+}
