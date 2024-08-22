@@ -1,7 +1,7 @@
 /* New Hero Section with Image */
 #hero {
     min-height: 100vh; /* Full viewport height */
-    background: linear-gradient(45deg, #278bf6, #0163cb); /* Gradient background */
+    background: linear-gradient(75deg, #7cb7f6, #0163cb); /* Gradient background */
     color: #fff;
     padding: 60px 20px;
 }
@@ -26,10 +26,19 @@
     font-size: 1.1rem;
     padding: 10px 30px;
     border-radius: 30px;
+    width: 10rem;
+    outline: none;
+    border: 2px solid #fff;
+}
+
+#hero .btn:hover {
+    background-color: #278bf6;
+    color: #fff;
+    border: 2px solid #fff;
 }
 
 #hero img {
-    max-width: 250px; /* Set a max width for the image */
+    max-width: 350px; /* Set a max width for the image */
     border: 5px solid #fff; /* Add a white border around the image */
     border-radius: 50%; /* Make the image circular */
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a subtle shadow for depth */

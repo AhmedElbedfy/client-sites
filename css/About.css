@@ -14,6 +14,12 @@
 }
 
 /* Responsive adjustments */
+@media (max-width: 1030px) {
+    #about img {
+        max-width: 300px; /* Further reduce image size on smaller screens */
+    }
+}
+
 @media (max-width: 768px) {
     #about {
         padding: 40px 15px; /* Reduce padding on smaller screens */
@@ -30,7 +36,7 @@
     }
 
     #about img {
-        max-width: 300px; /* Further reduce image size on extra extra small screens */
+        max-width: 100%; /* Further reduce image size on extra extra small screens */
     }
 
     #about p {
