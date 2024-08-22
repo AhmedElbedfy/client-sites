@@ -1,0 +1,12 @@
+/* Style the service cards */
+#services .card {
+    padding: 20px; /* Add more padding */
+    background-color: #fff; /* Add a white background */
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+#services .card:hover {
+    transform: translateY(-10px); /* Increase the hover effect */
+}
