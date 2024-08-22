@@ -1,14 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-EG">
 
 <head>
 
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <head>
+        <!-- Start General Tags -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="description"
+            content="Ahmed Amer is a HR Professional and Career Coach specializing in talent acquisition, recruitment process optimization, and career development.">
+        <meta name="keywords"
+            content="HR Professional, Career Coach, Talent Acquisition, Recruitment, Career Development">
+        <meta name="author" content="Ahmed Amer">
+        <!-- End General Tags -->
+        <!-- Start Social Media Tags -->
+        <meta property="og:title" content="Ahmed Amer - HR & Career Development">
+        <meta property="og:description"
+            content="Ahmed Amer is an HR Professional and Career Coach specializing in talent acquisition, recruitment process optimization, and career development.">
+        <meta property="og:image" content="images/Ahmed Amer.jpg">
+        <meta property="og:url" content="https://yourwebsite.com">
+        <meta property="og:type" content="website">
+        <!-- End Social Media Tags -->
 
+        <title>Ahmed Amer - Expert HR Professional & Career Coach | Talent Acquisition & Career Development</title>
 
-    <title>Ahmed Amer - HR & Career Development</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="style.css">
+        <!-- Start CSS Tags -->
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <!-- Start Main CSS -->
+        <link rel="stylesheet" href="css/General.css">
+        <link rel="stylesheet" href="css/Hero.css">
+        <link rel="stylesheet" href="css/About.css">
+        <link rel="stylesheet" href="css/Services.css">
+        <link rel="stylesheet" href="css/Testimonials.css">
+        <link rel="stylesheet" href="css/Contact.css">
+        <link rel="stylesheet" href="css/Footer.css">
+        <link rel="stylesheet" href="css/Responsive.css">
+        <link rel="stylesheet" href="css/Animation.css">
+        <!-- End CSS Tags -->
+    </head>
+
 </head>
 
 <body>
@@ -20,11 +52,12 @@
                     <h1 class="display-3 font-weight-bold">Ahmed Amer</h1>
                     <h2 class="mb-4">HR Professional & Career Coach</h2>
                     <p class="lead mb-4">Connecting Talent with Opportunity</p>
-                    <a href="#services" class="m-2 btn btn-light btn-lg"> Services</a>
-                    <a href="#call-to-action" class="btn btn-light btn-lg">Contact Me</a>
+                    <a class="m-2 btn btn-light btn-lg" onclick="scrollToSection('services')"> Services</a>
+                    <a class="btn btn-light btn-lg" onclick="scrollToSection('call-to-action')">Contact Me</a>
                 </div>
-                <div class="col-md-4">
-                    <img src="ahmed-photo.jpg" alt="Ahmed Amer's Photo" class="img-fluid rounded-circle shadow-lg mt-4">
+                <div class=" col-md-4">
+                    <img src="images/Ahmed Amer.jpg" alt="Ahmed Amer's Photo"
+                        class="img-fluid rounded-circle shadow-lg mt-4" loading="lazy">
                 </div>
             </div>
         </div>
@@ -45,7 +78,8 @@
                         individuals unlock their full potential and achieve their career aspirations.</p>
                 </div>
                 <div class="col-md-6 text-right">
-                    <img src="working-with-cv.png" alt="Ahmed Amer" class="img-fluid  shadow-lg">
+                    <img src="images/HR Ahmed Amer Logo.png" alt="HR Ahmed Amer LOGO" class="img-fluid  shadow-lg"
+                        loading="lazy">
                 </div>
             </div>
         </section>
@@ -136,7 +170,8 @@
         <p>Ready to take the next step in your career or find the perfect candidate for your team? Get in touch today!
         </p>
         <a href="mailto:ahmed.amer1661998@gmail.com" class="btn btn-primary">Contact Me</a>
-        <a href="https://www.linkedin.com/in/ahmed-amer-902584184/" class="btn btn-outline-primary">LinkedIn Profile</a>
+        <a href="https://www.linkedin.com/in/ahmed-amer-902584184/" class="btn btn-outline-primary mx-2">LinkedIn
+            Profile</a>
         <a href="https://wa.me/201119317468" class="btn btn-success" target="_blank">WhatsApp Me</a>
     </section>
 
@@ -150,7 +185,30 @@
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script src="script.js"></script>
+    <script src="scripts/script.js"></script>
+
+    <!-- Schema.org JSON-LD for SEO -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "name": "Ahmed Amer",
+          "jobTitle": "Senior HR Recruiter",
+          "url": "http://www.yourwebsite.com",  
+          "email": "ahmed.amer1661998@gmail.com",
+          "telephone": "+20-111-931-7468",
+          "address": {
+            "@type": "12651",
+            "addressLocality": "Giza",
+            "addressCountry": "Egypt"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/ahmed-amer-902584184/"
+          ],
+          "description": "Ahmed Amer is a Senior HR Recruiter based in Giza, Egypt, specializing in talent acquisition and recruitment process optimization."
+        }
+        </script>
+
 
 </body>
 

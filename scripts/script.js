@@ -23,3 +23,12 @@ document.addEventListener("DOMContentLoaded", function () {
     let targets = document.querySelectorAll('.animate-on-scroll');
     targets.forEach(target => observer.observe(target));
 });
+
+function scrollToSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    if (section) {
+        section.scrollIntoView({
+            behavior: 'smooth'
+        });
+    }
+}

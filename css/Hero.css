@@ -1,7 +1,7 @@
 /* New Hero Section with Image */
 #hero {
     min-height: 100vh; /* Full viewport height */
-    background: linear-gradient(75deg, #7cb7f6, #0163cb); /* Gradient background */
+    background: linear-gradient(120deg, #7cb7f6, #0163cb); /* Gradient background */
     color: #fff;
     padding: 60px 20px;
 }
@@ -28,13 +28,35 @@
     border-radius: 30px;
     width: 10rem;
     outline: none;
-    border: 2px solid #fff;
+    position: relative; /* Required for positioning the pseudo-element */
+    overflow: hidden;
+    border: none;
+}
+
+#hero .btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%; /* Start the spark off the left edge */
+    width: 50%; /* Adjust the width of the spark */
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0)
+    ); /* White to transparent gradient */
+    transform: skewX(-45deg); /* Angle the spark */
+    transition: left 0.4s ease-in-out; /* Smooth transition */
+}
+
+#hero .btn:hover::before {
+    left: 110%; /* Move the spark to the right edge on hover */
 }
 
 #hero .btn:hover {
-    background-color: #278bf6;
-    color: #fff;
-    border: 2px solid #fff;
+    /* background: linear-gradient(160deg, #7cb7f6, #327dcc); */
+    /* color: #fff; */
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2); /* Add a subtle  */
 }
 
 #hero img {
