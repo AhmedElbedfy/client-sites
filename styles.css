@@ -249,7 +249,7 @@ body {
 /* Start Contact Buttons */
 
 /* Button Container */
-.button-container {
+.contact .button-container {
     display: flex;
     flex-direction: row;
     gap: 15px;
@@ -382,9 +382,6 @@ footer a {
 }
 
 @media (max-width: 800px) {
-    .logo {
-        /* display: none; */
-    }
     .navbar {
         flex-direction: column;
         padding-bottom: 10px;
