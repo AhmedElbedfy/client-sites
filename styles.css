@@ -65,7 +65,7 @@ body {
 }
 
 .hero {
-    padding-top: 120px;
+    padding-top: 60px;
 }
 
 .hero .hero-img {
@@ -290,7 +290,7 @@ body {
 }
 
 /* Media Queries */
-@media (max-width: 768px) {
+@media (max-width: 560px) {
     .about,
     .why-join,
     .jobs,
