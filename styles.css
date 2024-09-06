@@ -245,11 +245,81 @@ body {
 }
 
 /* Contact Section */
-.contact-form {
+
+/* Start Contact Buttons */
+
+/* Button Container */
+.button-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
-    gap: 20px;
+    padding: 20px;
+}
+
+/* Button Styles */
+.button.alt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 15px 30px;
+    /* background-color: transparent; */
+    border: 2px solid;
+    border-radius: 50px;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    width: 200px;
+}
+
+.button.alt i {
+    margin-right: 8px;
+}
+
+/* WhatsApp Button */
+.whatsapp {
+    border-color: #25d366;
+    color: #25d366;
+}
+
+.whatsapp:hover {
+    background-color: #25d366;
+    color: #fff;
+}
+
+/* LinkedIn Button */
+.linkedin {
+    border-color: #0077b5;
+    color: #0077b5;
+}
+
+.linkedin:hover {
+    background-color: #0077b5;
+    color: #fff;
+}
+
+/* Email Button */
+.email {
+    border-color: #dd4b39;
+    color: #dd4b39;
+}
+
+.email:hover {
+    background-color: #dd4b39;
+    color: #fff;
+}
+
+/* End Contact Buttons */
+
+/* .contact-form {
+    align-items: center;
+    justify-content: center;
 }
 
 .contact-form input,
@@ -277,7 +347,7 @@ body {
 
 .submit-btn:hover {
     background: #005f8a;
-}
+} */
 
 /* Footer */
 .footer {
@@ -294,6 +364,16 @@ footer a {
 }
 
 /* Media Queries */
+
+@media (max-width: 1300px) {
+    .about,
+    .why-join,
+    .jobs,
+    .testimonials,
+    .contact {
+        margin: 40px 2rem;
+    }
+}
 
 @media (max-width: 1080px) {
     .hero .hero-img img {
@@ -318,6 +398,16 @@ footer a {
     .nav-links li a {
         font-size: 1.2em;
         padding: 10px 10px;
+    }
+
+    .button-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .button.alt {
+        width: 100%;
+        max-width: 300px;
     }
 }
 

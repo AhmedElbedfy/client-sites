@@ -42,6 +42,10 @@
     <link rel="stylesheet" href="styles.css">
 
     <script defer src="scripts.js"></script>
+
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 
 <body>
@@ -167,12 +171,31 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <h2>Contact Me</h2>
-        <form name="contact" action="#" method="post" class="contact-form" data-netlify="true">
+
+        <div class="button-container">
+            <!-- WhatsApp Button -->
+            <a href="https://wa.me/201094630637" target="_blank" class="button alt whatsapp">
+                <i class="fab fa-whatsapp"></i> WhatsApp Me
+            </a>
+
+            <!-- LinkedIn Button -->
+            <a href="https://www.linkedin.com/in/hrahmedamr" target="_blank" class="button alt linkedin">
+                <i class="fab fa-linkedin"></i> LinkedIn Profile
+            </a>
+
+            <!-- Email Button -->
+            <a href="mailto:aamr7080@gmaiI.com" class="button alt email">
+                <i class="fas fa-envelope"></i> Email Me
+            </a>
+        </div>
+
+
+        <!-- <form name="contact" action="#" method="post" class="contact-form">
             <input type="text" placeholder="Your Name" required>
             <input type="email" placeholder="Your Email" required>
             <textarea placeholder="Your Message" required></textarea>
             <button type="submit" class="submit-btn">Send Message</button>
-        </form>
+        </form> -->
     </section>
 
     <!-- Footer Section -->
