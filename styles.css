@@ -290,6 +290,33 @@ body {
 }
 
 /* Media Queries */
+
+@media (max-width: 1080px) {
+    .hero .hero-img img {
+        width: 400px;
+    }
+}
+
+@media (max-width: 800px) {
+    .logo {
+        /* display: none; */
+    }
+    .navbar {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+
+    .nav-links {
+        padding: 0;
+        gap: 15px;
+    }
+
+    .nav-links li a {
+        font-size: 1.2em;
+        padding: 10px 10px;
+    }
+}
+
 @media (max-width: 560px) {
     .about,
     .why-join,
@@ -299,13 +326,25 @@ body {
         margin: 40px 10px;
     }
 
-    .navbar {
-        display: none;
+    .about h2,
+    .why-join h2,
+    .jobs h2,
+    .testimonials h2,
+    .contact h2 {
+        font-size: 1.6rem;
     }
 
-    .logo {
-        display: none;
+    .hero {
+        padding-top: 120px;
     }
+
+    /* .navbar {
+        display: none;
+    } */
+
+    /* .logo {
+        display: none;
+    } */
     .navbar {
         flex-direction: column;
     }
@@ -322,10 +361,6 @@ body {
 
     .scroll-down-indicator {
         bottom: 120px;
-    }
-
-    .why-join h2 {
-        font-size: 2em;
     }
 
     .benefits {
