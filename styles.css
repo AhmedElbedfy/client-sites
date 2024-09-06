@@ -157,7 +157,7 @@ body {
     margin: 40px auto;
     border-radius: 15px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
-    max-width: 1200px;
+    max-width: 960px;
     scroll-margin-top: 100px;
 }
 
@@ -287,6 +287,10 @@ body {
     padding: 20px;
     margin-top: 40px;
     font-size: 1em;
+}
+
+footer a {
+    color: #fff;
 }
 
 /* Media Queries */
