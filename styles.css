@@ -18,11 +18,14 @@ body {
 /* Header Section */
 .header {
     background: linear-gradient(rgba(26, 43, 76, 0.85), rgba(26, 43, 76, 0.85)), url("images/header-bg.jpg");
+    background: linear-gradient(rgba(26, 43, 76, 0.85), rgba(26, 43, 76, 0.85)),
+        url("https://www.corporatevision-news.com/wp-content/uploads/2023/06/businessman-an-employer-holding-a-wooden-cut-cir-2022-07-12-04-56-11-utc.jpg");
     background-size: cover;
     background-position: center;
     color: #fff;
     padding: 120px 0;
     text-align: center;
+    height: 100vh;
 }
 
 .header-content h1 {
