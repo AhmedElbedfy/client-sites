@@ -212,6 +212,7 @@ body {
     flex-direction: column; /* Change to row on larger screens */
     align-items: center;
     justify-content: center;
+
     gap: 20px;
     max-width: 800px;
     margin: 0 auto;
@@ -222,10 +223,18 @@ body {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
 }
 
+.taman-careers .careers-content div {
+    text-align: center;
+}
+
 @media (min-width: 768px) {
     .taman-careers .careers-content {
         flex-direction: row; /* Row layout for larger screens */
         padding: 40px; /* Adjusts padding for larger screens */
+    }
+
+    .taman-careers .careers-content div {
+        text-align: left;
     }
 }
 
@@ -334,13 +343,13 @@ body {
 
 .social-links a {
     color: #bdc3c7; /* Subtle color for social links */
+    display: inline-block;
     margin: 0 15px;
     text-decoration: none;
     /* transition: all 0.5s ease; */
     padding: 10px 12px;
     border: 1px solid transparent;
     /* transition: transform 0.3s ease; Add a smooth transition */
-
     font-weight: normal; /* Normal weight for social links */
 }
 
