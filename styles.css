@@ -313,6 +313,7 @@ body {
 
 /* Footer Section */
 .footer {
+    padding-top: 3rem;
     background-color: var(--text-color-dark);
     color: #fff;
     text-align: center;
