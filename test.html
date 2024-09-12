@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Salah Taman - HR Business Partner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* styles.css */
+
+        body {
+            font-family: "Poppins", sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f7fa;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            background-color: #1a2b4c;
+            color: #fff;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .header h1 {
+            font-size: 56px;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 24px;
+            margin: 20px 0 40px;
+        }
+
+        .cta-button {
+            background-color: #ff5733;
+            color: #fff;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+            transition: background-color 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: #c70039;
+        }
+
+        section {
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 42px;
+            margin-bottom: 40px;
+            color: #1a2b4c;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 18px;
+            color: #555;
+        }
+
+        .experience-cards,
+        .services-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .experience-card,
+        .service-card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            min-width: 280px;
+            transition: transform 0.3s ease;
+        }
+
+        .experience-card:hover,
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Skills Section */
+        .skills {
+            background-color: #f8f8f8;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: inline-block;
+            text-align: left;
+        }
+
+        .skills-list li {
+            font-size: 16px;
+            padding: 10px 20px;
+            background-color: #fff;
+            margin: 10px;
+            border-radius: 5px;
+            display: inline-block;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: #fff;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .testimonial {
+            background-color: #f8f8f8;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin: 20px;
+            display: inline-block;
+            max-width: 500px;
+            text-align: left;
+        }
+
+        .testimonial {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            max-width: 600px;
+            margin: 20px auto;
+            font-style: italic;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact input,
+        .contact textarea,
+        .contact-button {
+            padding: 15px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .contact-button {
+            background-color: #1a2b4c;
+            color: #fff;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: #1e387a;
+        }
+
+        .footer {
+            background-color: #1a2b4c;
+            color: #fff;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .footer .social-links a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .footer .social-links a:hover {
+            color: #ff5733;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1>Mahmoud Salah Taman</h1>
+                <p>HR Business Partner with Expertise in Talent Acquisition and Employee Engagement</p>
+                <button class="cta-button">Contact Me</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Mahmoud</h2>
+            <p>Mahmoud Salah Taman is a seasoned HR Business Partner with extensive experience in human resources
+                management, talent acquisition, employee engagement, and organizational development. He is passionate
+                about creating positive workplace environments, driving performance, and building strong teams through
+                strategic HR practices.</p>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience">
+        <div class="container">
+            <h2>Professional Experience</h2>
+            <div class="experience-cards">
+                <div class="experience-card">
+                    <h3>Human Resources Business Partner at El Sewedy Electrometer Group</h3>
+                    <p><strong>2023 - Present</strong></p>
+                    <p>Overseeing HR functions including talent acquisition, employee relations, and performance
+                        management, Mahmoud has successfully improved employee retention rates by 25% and streamlined
+                        the recruitment process, reducing hiring times by 30%.</p>
+                </div>
+                <div class="experience-card">
+                    <h3>Assistant manager Human REsources at Majid Al Futtaim.</h3>
+                    <p><strong>2021 - 2023</strong></p>
+                    <p>Led the talent acquisition team, developing effective hiring strategies and building a robust
+                        pipeline of candidates, resulting in a 40% increase in successful hires.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div class="services-cards">
+                <div class="service-card">
+                    <h3>Talent Acquisition & Recruiting</h3>
+                    <p>Developing and executing effective hiring strategies to attract and retain top talent.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Employee Engagement & Retention</h3>
+                    <p>Creating programs and initiatives to foster a positive and productive work environment.</p>
+                </div>
+                <div class="service-card">
+                    <h3>HR Strategy & Organizational Development</h3>
+                    <p>Building and implementing HR policies that align with business goals to drive organizational
+                        success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Certifications Section -->
+    <section class="skills">
+        <div class="container">
+            <h2>Skills & Certifications</h2>
+            <ul class="skills-list">
+                <li>Talent Acquisition</li>
+                <li>Employee Relations</li>
+                <li>Performance Management</li>
+                <li>HR Policy Development</li>
+                <li>Certified HR Business Partner (CHRP)</li>
+                <li>Strategic Workforce Planning</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Colleagues Say</h2>
+            <div class="testimonial">
+                <p>"Mahmoud's expertise in HR and talent acquisition has been instrumental in transforming our hiring
+                    process and boosting employee satisfaction." - Colleague Name</p>
+            </div>
+            <div class="testimonial">
+                <p>"A true HR professional, Mahmoud's strategies for employee engagement have led to significant
+                    improvements in our team dynamics." - Colleague Name</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2>Contact Mahmoud</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="contact-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Mahmoud Salah Taman. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/mahmoud-salah-taman-%F0%9F%87%B5%F0%9F%87%B8-793976115/"
+                    target="_blank">LinkedIn</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
