@@ -260,7 +260,7 @@ body {
     background-color: #eaf1f8;
     padding: 60px 0;
     text-align: center;
-    margin: 60px 0;
+    /* margin: 60px 0; */
 }
 
 .contact h2 {
@@ -281,15 +281,77 @@ body {
     color: #fff;
     padding: 30px 0;
     text-align: center;
+    padding-bottom: 0;
+}
+
+.footer .container {
+    padding-bottom: 0;
+}
+
+.footer .copyright {
+    /* margin-top: 20px; */
+    font-size: 0.9rem; /* Slightly smaller text */
+    color: #bdc3c7; /* Muted color for copyright text */
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.footer .copyright-link {
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+    transition:
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.footer .copyright-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #e74c3c;
+    bottom: -3px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.footer .copyright-link:hover {
+    color: #e74c3c;
+    transform: scale(0.95);
+}
+
+.footer .copyright-link:hover::after {
+    width: 100%;
+}
+
+.social-links {
+    margin-bottom: 10px;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid #3e4b57; /* Divider to separate social links */
 }
 
 .social-links a {
-    color: #fff;
+    color: #bdc3c7; /* Subtle color for social links */
     margin: 0 15px;
     text-decoration: none;
-    transition: color 0.3s ease;
+    /* transition: all 0.5s ease; */
+    padding: 10px 12px;
+    border: 1px solid transparent;
+    /* transition: transform 0.3s ease; Add a smooth transition */
+
+    font-weight: normal; /* Normal weight for social links */
 }
 
 .social-links a:hover {
     color: #e74c3c;
+    /* transform: scale(0.9); */
+    /* border: 1px solid #e74c3c; */
+    /* background-color: #3a4965; */
+    /* border-radius: 5px; */
+}
+
+.social-links a:active {
+    transform: scale(0.9); /* Scale down to 90% of original size when clicked */
 }
