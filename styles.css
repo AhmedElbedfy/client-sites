@@ -46,9 +46,11 @@ body {
     background-size: cover;
     background-position: center;
     color: var(--text-color-light);
-    padding: 120px 0;
     text-align: center;
     height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .header-content h1 {
