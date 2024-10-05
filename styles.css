@@ -185,6 +185,9 @@ body {
     z-index: 2;
 
     display: none;
+    opacity: 0;
+
+    transition: all 0.6s;
 }
 
 .experience .more-info .more-info-title {
@@ -195,7 +198,7 @@ body {
     box-shadow: var(--box-shadow-light);
     max-width: 80%;
     margin-inline: auto;
-    transition: all 0.3s ease;
+    transition: all 0.6s ease;
 }
 
 .experience .more-info ul {
@@ -216,7 +219,8 @@ body {
     border-radius: 10px;
     box-shadow: var(--box-shadow-light);
     max-width: 100%;
-    transition: all 0.2s ease;
+    opacity: 0;
+    transition: all 1s ease;
 }
 
 .experience .more-info li:hover,
