@@ -119,18 +119,20 @@ body {
 
 .scroll-down-indicator i {
     color: #0b7bbc;
+    background-color: #fff;
     text-decoration: none;
     font-size: 2em;
     transition: all 0.3s;
-    background-color: #ffdd59;
+
     padding: 1rem;
     border-radius: 50%;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
 .scroll-down-indicator i:hover {
-    /* color: #ffdd59; Hover effect */
-    background-color: #ffc107;
+    /* color: #ffc107; */
+    scale: 0.95;
+    /* background-color: #ffc107; */
 }
 
 /* Bounce Animation */
