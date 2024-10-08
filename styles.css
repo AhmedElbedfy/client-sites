@@ -117,15 +117,20 @@ body {
     margin-bottom: 10px;
 }
 
-.scroll-down-indicator a {
-    color: white;
+.scroll-down-indicator i {
+    color: #0b7bbc;
     text-decoration: none;
     font-size: 2em;
-    transition: color 0.3s ease;
+    transition: all 0.3s;
+    background-color: #ffdd59;
+    padding: 1rem;
+    border-radius: 50%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
 }
 
-.scroll-down-indicator a:hover {
-    color: #ffc107; /* Hover effect */
+.scroll-down-indicator i:hover {
+    /* color: #ffdd59; Hover effect */
+    background-color: #ffc107;
 }
 
 /* Bounce Animation */
@@ -429,13 +434,11 @@ footer a {
         padding-top: 120px;
     }
 
-    /* .navbar {
-        display: none;
-    } */
+    .navbar {
+        display: flex;
+        padding: 0.5rem;
+    }
 
-    /* .logo {
-        display: none;
-    } */
     .navbar {
         flex-direction: column;
     }
@@ -443,6 +446,8 @@ footer a {
     .nav-links {
         padding: 0;
         gap: 15px;
+        justify-content: center;
+        align-items: center;
     }
 
     .nav-links li a {
@@ -450,8 +455,10 @@ footer a {
         padding: 10px 0;
     }
 
+    .hero-img {
+    }
+
     .scroll-down-indicator {
-        bottom: 120px;
     }
 
     .benefits {
@@ -461,5 +468,20 @@ footer a {
 
     .benefit {
         width: fit-content;
+    }
+}
+
+@media (max-width: 350px) {
+    .hero {
+        padding-top: 20px;
+    }
+    .logo {
+        display: none;
+    }
+    .nav-links {
+        padding: 0;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
     }
 }
