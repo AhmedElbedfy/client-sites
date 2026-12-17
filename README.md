@@ -1,14 +1,14 @@
-# HR Portfolio Sites
+# Client Sites
 
-Three one-page personal websites I built for HR professionals in 2024. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
+Websites I built for clients. So far: three one-page personal websites for HR professionals, built in 2024. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
 
-**Live index:** https://ahmedelbedfy.github.io/hr-portfolio-sites/
+**Live index:** https://ahmedelbedfy.github.io/client-sites/
 
 | Site | Who it's for | Live | Code | Built |
 |------|--------------|------|------|-------|
-| Ahmed Amr | Human Resources Recruiter | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/ahmed-amr/) | [`ahmed-amr/`](ahmed-amr) | Sep to Oct 2024 |
-| Mahmoud Salah Taman | HR Business Partner | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/mahmoud-taman/) | [`mahmoud-taman/`](mahmoud-taman) | Sep to Oct 2024 |
-| Ahmed Amer | HR Professional and Career Coach | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/ahmed-amer/) | [`ahmed-amer/`](ahmed-amer) | Aug to Sep 2024 |
+| Ahmed Amr | Human Resources Recruiter | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`ahmed-amr/`](ahmed-amr) | Sep to Oct 2024 |
+| Mahmoud Salah Taman | HR Business Partner | [Open](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`mahmoud-taman/`](mahmoud-taman) | Sep to Oct 2024 |
+| Ahmed Amer | HR Professional and Career Coach | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`ahmed-amer/`](ahmed-amer) | Aug to Sep 2024 |
 
 ## What's in each site
 
@@ -23,7 +23,7 @@ Plain HTML, CSS and a little JavaScript. No build step and no dependencies, so e
 ## Structure
 
 ```
-hr-portfolio-sites/
+client-sites/
 ├── index.html          # Index page linking to the three sites
 ├── favicon.svg
 ├── ahmed-amr/          # was the amr-v1 repo
