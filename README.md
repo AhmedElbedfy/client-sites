@@ -1,0 +1,49 @@
+# HR Portfolio Sites
+
+Three one-page personal websites I built for HR professionals in 2024. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
+
+**Live index:** https://ahmedelbedfy.github.io/hr-portfolio-sites/
+
+| Site | Who it's for | Live | Code | Built |
+|------|--------------|------|------|-------|
+| Ahmed Amr | Human Resources Recruiter | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/ahmed-amr/) | [`ahmed-amr/`](ahmed-amr) | Sep to Oct 2024 |
+| Mahmoud Salah Taman | HR Business Partner | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/mahmoud-taman/) | [`mahmoud-taman/`](mahmoud-taman) | Sep to Oct 2024 |
+| Ahmed Amer | HR Professional and Career Coach | [Open](https://ahmedelbedfy.github.io/hr-portfolio-sites/ahmed-amer/) | [`ahmed-amer/`](ahmed-amer) | Aug to Sep 2024 |
+
+## What's in each site
+
+- **Ahmed Amr:** about, why join the team, current job openings, team testimonials and contact. Built as a recruiting page with an animated scroll-down cue.
+- **Mahmoud Salah Taman:** about, professional experience, services, skills and certifications, and colleague testimonials, with scroll animations.
+- **Ahmed Amer:** about, services (talent acquisition, recruitment, candidate experience, career development), testimonials and contact. Responsive layout.
+
+## Tech
+
+Plain HTML, CSS and a little JavaScript. No build step and no dependencies, so each folder can be opened straight in a browser or served by any static host.
+
+## Structure
+
+```
+hr-portfolio-sites/
+├── index.html          # Index page linking to the three sites
+├── favicon.svg
+├── ahmed-amr/          # was the amr-v1 repo
+├── mahmoud-taman/      # was the Taman-v1 repo
+└── ahmed-amer/         # was the HR-landing-page-v2 repo
+```
+
+## Run locally
+
+Open any folder's `index.html` in a browser, or serve the whole repo:
+
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000/
+```
+
+## History
+
+These sites started as three separate repos (`amr-v1`, `Taman-v1`, `HR-landing-page-v2`). They were brought together here with `git subtree`, so every original commit is still in this repo's log.
+
+---
+
+Built by [Ahmed Khaled](https://ahmedelbedfy.github.io/me/).

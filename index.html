@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Portfolio Sites | Ahmed Khaled</title>
+<meta name="description" content="Three one-page personal sites built for HR professionals.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#1f2933; --muted:#5f6b7a; --accent:#0f766e; --border:#e3e7ec; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1a1f25; --text:#e6e9ed; --muted:#9aa5b1; --accent:#2dd4bf; --border:#2a3038; } }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  main { max-width:960px; margin:0 auto; padding:48px 20px; }
+  h1 { margin:0 0 8px; font-size:2rem; }
+  .lead { color:var(--muted); margin:0 0 32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:22px; display:flex; flex-direction:column; gap:10px; }
+  .card img { width:64px; height:64px; object-fit:contain; border-radius:10px; }
+  .card h2 { margin:0; font-size:1.15rem; }
+  .role { color:var(--muted); margin:0; font-size:.95rem; }
+  .links { margin-top:auto; display:flex; gap:12px; flex-wrap:wrap; }
+  .links a { color:var(--accent); font-weight:600; text-decoration:none; }
+  .links a:hover { text-decoration:underline; }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+  footer a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>HR Portfolio Sites</h1>
+  <p class="lead">Three one-page personal sites I built for HR professionals in 2024, each with its own design.</p>
+  <div class="grid">
+    <article class="card">
+      <img src="ahmed-amr/images/aamr.png" alt="Ahmed Amr logo">
+      <h2>Ahmed Amr</h2>
+      <p class="role">Human Resources Recruiter</p>
+      <div class="links"><a href="ahmed-amr/">Open site</a><a href="https://github.com/AhmedElbedfy/hr-portfolio-sites/tree/main/ahmed-amr">Code</a></div>
+    </article>
+    <article class="card">
+      <img src="mahmoud-taman/images/taman.png" alt="Mahmoud Salah Taman logo">
+      <h2>Mahmoud Salah Taman</h2>
+      <p class="role">HR Business Partner</p>
+      <div class="links"><a href="mahmoud-taman/">Open site</a><a href="https://github.com/AhmedElbedfy/hr-portfolio-sites/tree/main/mahmoud-taman">Code</a></div>
+    </article>
+    <article class="card">
+      <img src="ahmed-amer/images/HR%20Ahmed%20Amer%20Logo.png" alt="Ahmed Amer logo">
+      <h2>Ahmed Amer</h2>
+      <p class="role">HR Professional and Career Coach</p>
+      <div class="links"><a href="ahmed-amer/">Open site</a><a href="https://github.com/AhmedElbedfy/hr-portfolio-sites/tree/main/ahmed-amer">Code</a></div>
+    </article>
+  </div>
+  <footer>Built by <a href="https://ahmedelbedfy.github.io/me/">Ahmed Khaled</a>.</footer>
+</main>
+</body>
+</html>
