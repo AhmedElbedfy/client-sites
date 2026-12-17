@@ -1,0 +1,11 @@
+/* General Section Padding */
+#about,
+#services,
+#testimonials,
+#call-to-action {
+    padding: 8rem 2rem; /* Reduce padding for all sections */
+}
+
+.color-background {
+    background-color: #f9f9f9; /* Light background for contrast */
+}
