@@ -1,0 +1,26 @@
+/* Smaller screens (max-width: 768px) */
+@media (max-width: 768px) {
+    #about,
+    #services,
+    #testimonials,
+    #call-to-action {
+        padding: 40px 20px;
+    }
+
+    #services .col-md-6,
+    #testimonials .col-md-4 {
+        width: 100%; /* Full width for service and testimonial cards */
+    }
+
+    #call-to-action .btn {
+        display: block;
+        margin-bottom: 15px; /* Stack buttons vertically */
+    }
+}
+
+/* Extra small screens (max-width: 576px) */
+@media (max-width: 576px) {
+    #call-to-action h2 {
+        font-size: 1.5rem;
+    }
+}

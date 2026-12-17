@@ -1,0 +1,45 @@
+/* General styles for the About Me section */
+#about {
+    padding: 60px 20px; /* Add padding for better spacing */
+    background-color: #f8f9fa; /* Optional: Light background color for contrast */
+    text-align: center;
+    animation: fadeIn 1s ease-out;
+}
+
+#about img {
+    max-width: 450px; /* Limit the image width */
+    margin-top: 20px;
+    animation: fadeIn 1s ease-out;
+    animation-delay: 0.5s;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1030px) {
+    #about img {
+        max-width: 300px; /* Further reduce image size on smaller screens */
+    }
+}
+
+@media (max-width: 768px) {
+    #about {
+        padding: 40px 15px; /* Reduce padding on smaller screens */
+    }
+
+    #about img {
+        max-width: 500px; /* Further reduce image size on smaller screens */
+    }
+}
+
+@media (max-width: 576px) {
+    #about {
+        padding: 30px 10px; /* Further reduce padding on extra small screens */
+    }
+
+    #about img {
+        max-width: 100%; /* Further reduce image size on extra extra small screens */
+    }
+
+    #about p {
+        font-size: 0.9rem; /* Adjust font size for readability on small screens */
+    }
+}

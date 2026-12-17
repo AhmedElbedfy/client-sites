@@ -1,0 +1,110 @@
+/* New Hero Section with Image */
+#hero {
+    min-height: 100vh; /* Full viewport height */
+    background: linear-gradient(120deg, #7cb7f6, #0163cb); /* Gradient background */
+    color: #fff;
+    padding: 60px 20px;
+}
+
+#hero h1 {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+#hero h2 {
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+#hero p.lead {
+    font-size: 1.25rem;
+    margin-bottom: 30px;
+}
+
+#hero .btn {
+    font-size: 1.1rem;
+    padding: 10px 30px;
+    border-radius: 30px;
+    width: 10rem;
+    outline: none;
+    position: relative; /* Required for positioning the pseudo-element */
+    overflow: hidden;
+    border: none;
+}
+
+#hero .btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%; /* Start the spark off the left edge */
+    width: 50%; /* Adjust the width of the spark */
+    height: 100%;
+    background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.3),
+        rgba(255, 255, 255, 0)
+    ); /* White to transparent gradient */
+    transform: skewX(-45deg); /* Angle the spark */
+    transition: left 0.4s ease-in-out; /* Smooth transition */
+}
+
+#hero .btn:hover::before {
+    left: 110%; /* Move the spark to the right edge on hover */
+}
+
+#hero .btn:hover {
+    /* background: linear-gradient(160deg, #7cb7f6, #327dcc); */
+    /* color: #fff; */
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.2); /* Add a subtle  */
+}
+
+#hero img {
+    max-width: 350px; /* Set a max width for the image */
+    border: 5px solid #fff; /* Add a white border around the image */
+    border-radius: 50%; /* Make the image circular */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Add a subtle shadow for depth */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    #hero h1 {
+        font-size: 2.5rem;
+    }
+
+    #hero h2 {
+        font-size: 1.5rem;
+    }
+
+    #hero p.lead {
+        font-size: 1rem;
+    }
+
+    #hero .btn {
+        font-size: 1rem;
+        padding: 10px 20px;
+    }
+
+    #hero img {
+        max-width: 200px; /* Reduce the image size on smaller screens */
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero h2 {
+        font-size: 1.25rem;
+    }
+
+    #hero p.lead {
+        font-size: 0.9rem;
+    }
+
+    #hero img {
+        max-width: 150px; /* Further reduce the image size on extra small screens */
+    }
+}
