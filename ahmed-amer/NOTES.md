@@ -16,19 +16,13 @@ One-page personal site for Ahmed Amer Abdelazim (talent acquisition, OD and trai
 
 ## Content sources
 
-Only facts from his LinkedIn profile (captured 21 Dec 2026). Nothing invented.
+Only facts from his LinkedIn profile (read 21 Dec 2026): headline, About, experience, education, certifications, languages and skills. Recommendations are quoted word for word, with an ellipsis where a long one is cut. Nothing invented.
 
-Still pending, marked in the page with `class="placeholder-note"` / `data-placeholder` and an HTML comment:
-
-- `education`: LinkedIn's header shows the Arab Academy for Science, Technology and Maritime Transport, while Highlights show Helwan University (2017 to 2020). Needs confirming.
-- `certifications`
-- `cv`: add the PDF as `files/ahmed-amer-cv.pdf` and turn the button into a link
-- `recommendations`: quote real LinkedIn recommendations exactly, with name and title
-
-Find them all with `grep -n data-placeholder index.html`.
+The CV button links to his LinkedIn profile, where the CV is featured. If a PDF is supplied, add it as `files/ahmed-amer-cv.pdf` and point the button at it.
 
 ## How to change things
 
+- **New certification:** add an `<li>` to `.cert-list`, newest first.
 - **New job:** add an `<li>` at the top of the timeline in `#experience`, and a `<span class="seg ...">` at the end of `.career-bar` with `data-start` / `data-end` as `YYYY-MM` (or `now`). Move `data-end="now"` off the old role.
 - **Colors:** edit the variables at the top of `style.css` (both the light block and the two dark blocks).
 
