@@ -12,7 +12,7 @@ One-page personal site for Ahmed Amer Abdelazim (talent acquisition, OD and trai
 | `assets/main.js` | Theme toggle, mobile menu, scroll reveal, career bar sizing, footer year |
 | `assets/analytics.js` | Google Analytics config (same property as the 2024 site) |
 | `favicon.svg`, `images/favicon.ico`, `images/apple-touch-icon.png` | "HR." tab icon |
-| `images/Ahmed Amer.jpg`, `images/HR Ahmed Amer Logo.png` | Photo and logo. Keep the file names: the repo index page links the logo |
+| `images/ahmed-amer.jpg`, `images/HR Ahmed Amer Logo.png` | Photo and logo. Keep the logo file name: the repo index page links it |
 
 ## Content sources
 
