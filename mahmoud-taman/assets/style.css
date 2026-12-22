@@ -196,7 +196,7 @@ ul { margin: 0; padding: 0; }
 section { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
 .alt { background: var(--bg-alt); }
 .section-head { max-width: 46rem; margin-bottom: 2rem; }
-.section-head .kicker { color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.5rem; }
+.kicker, .section-head .kicker { color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem; font-weight: 700; margin-bottom: 0.5rem; }
 .section-head p { color: var(--muted); }
 
 .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: start; }
