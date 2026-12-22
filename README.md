@@ -6,14 +6,14 @@ Websites I built for clients. So far: three one-page personal websites for HR pr
 
 | Site | Who it's for | Live | Code | Built |
 |------|--------------|------|------|-------|
-| Ahmed Amr | Human Resources Recruiter | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`ahmed-amr/`](ahmed-amr) | Sep to Oct 2024 |
+| Ahmed Amr | Recruitment Specialist and Trainer | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/) | [`ahmed-amr/`](ahmed-amr) | Sep to Oct 2024, rebuilt Dec 2026 |
 | Mahmoud Salah Taman | HR Business Partner | [Open](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`mahmoud-taman/`](mahmoud-taman) | Sep to Oct 2024 |
 | Ahmed Amer | Senior Talent Acquisition Specialist | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`ahmed-amer/`](ahmed-amer) | Aug to Sep 2024, rebuilt Dec 2026 |
 | Hisham El-Amir | AI Architect at Dubai Police | [Open](https://ahmedelbedfy.github.io/client-sites/hisham-elamir/) | [`hisham-elamir/`](hisham-elamir) | Rebuilt Dec 2026 |
 
 ## What's in each site
 
-- **Ahmed Amr:** about, why join the team, current job openings, team testimonials and contact. Built as a recruiting page with an animated scroll-down cue.
+- **Ahmed Amr:** rebuilt in Dec 2026 from his LinkedIn profile. About, what he does, a two-lane career chart and timeline (2017 to now), the Canadian Chamber HR Diploma, education, skills and contact. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. See [`ahmed-amr/NOTES.md`](ahmed-amr/NOTES.md).
 - **Mahmoud Salah Taman:** about, professional experience, services, skills and certifications, and colleague testimonials, with scroll animations.
 - **Ahmed Amer:** rebuilt in Dec 2026 from his LinkedIn profile. About, expertise, freelance services, a career path chart and timeline (2019 to now), education and certifications, hiring focus, recommendations and contact. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. See [`ahmed-amer/NOTES.md`](ahmed-amer/NOTES.md).
 - **Hisham El-Amir:** one-page CV rebuilt in Dec 2026 from his LinkedIn profile. Career timeline (2016 to now), skills, publications, Leanpub books, projects, education, certifications and recommendations. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. Moved here from `frontend-portfolio/client-work/hisham-simple-cv`. See [`hisham-elamir/NOTES.md`](hisham-elamir/NOTES.md).
