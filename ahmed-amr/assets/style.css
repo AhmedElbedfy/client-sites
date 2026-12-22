@@ -237,6 +237,9 @@ ul, ol { margin: 0; padding: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .seg-train { color: #06111f; } }
 .career-axis { position: relative; height: 22px; margin-left: 204px; color: var(--muted); font-size: 0.78rem; }
 .career-axis span { position: absolute; transform: translateX(-50%); }
+.career-legend { list-style: none; display: none; flex-wrap: wrap; gap: 6px 14px; margin: 6px 0 4px; font-size: 0.82rem; color: var(--muted); }
+.career-legend li { display: flex; align-items: center; gap: 6px; }
+.career-legend .key { width: 12px; height: 12px; border-radius: 4px; }
 .career figcaption { color: var(--muted); font-size: 0.88rem; margin-top: 8px; }
 
 /* Timeline */
@@ -334,7 +337,8 @@ ul, ol { margin: 0; padding: 0; }
   .career { padding: 16px; }
   .career-lane { grid-template-columns: 1fr; gap: 4px; }
   .career-axis { margin-left: 0; }
-  .seg { font-size: 0.66rem; padding: 0 2px; }
+  .seg { font-size: 0; padding: 0; }
+  .career-legend { display: flex; }
   .stats li { padding: 16px 14px; }
   .stat-num { font-size: 1.3rem; }
 }
