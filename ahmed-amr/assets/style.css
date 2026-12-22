@@ -116,8 +116,8 @@ ul, ol { margin: 0; padding: 0; }
 .header-inner { display: flex; align-items: center; gap: 18px; min-height: 64px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 700; }
 .brand-mark {
-  display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 10px;
-  background: var(--accent-strong); color: #fff; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.04em;
+  display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px;
+  background: var(--accent-strong); color: #fff; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; line-height: 1;
 }
 .brand-mark .dot { color: #fff; }
 .site-nav { display: flex; gap: 4px; margin-left: auto; }
