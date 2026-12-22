@@ -1,6 +1,6 @@
 # Client Sites
 
-Websites I built for clients. So far: three one-page personal websites for HR professionals, built in 2024, and a CV site for an AI architect. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
+Websites I built for clients. So far: three one-page personal websites for HR professionals, first built in 2024, and a CV site for an AI architect. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
 
 **Live index:** https://ahmedelbedfy.github.io/client-sites/
 
