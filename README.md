@@ -18,7 +18,7 @@ Websites I built for clients. So far: three one-page personal websites for HR pr
 - **Mahmoud Salah Taman:** about, professional experience, services, skills and certifications, and colleague testimonials, with scroll animations.
 - **Ahmed Amer:** rebuilt in Dec 2026 from his LinkedIn profile. About, expertise, freelance services, a career path chart and timeline (2019 to now), education and certifications, hiring focus, recommendations and contact. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. See [`ahmed-amer/NOTES.md`](ahmed-amer/NOTES.md).
 - **Hisham El-Amir:** one-page CV rebuilt in Dec 2026 from his LinkedIn profile. Career timeline (2016 to now), skills, publications, Leanpub books, projects, education, certifications and recommendations. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. Moved here from `frontend-portfolio/client-work/hisham-simple-cv`. See [`hisham-elamir/NOTES.md`](hisham-elamir/NOTES.md).
-- **Baher Sallam:** built in Dec 2026 from his LinkedIn profile. An orange hero with a drawn server rack, toolkit, rising career steps (2023 to now), 8 certificates, grouped skills, education and a recommendation. Light, dark and auto themes, no frameworks, no analytics, strict Content-Security-Policy. See [`baher-sallam/NOTES.md`](baher-sallam/NOTES.md).
+- **Baher Sallam:** built in Dec 2026 from his LinkedIn profile. A violet hero with pink buttons and a drawn server rack, toolkit, rising career steps (2023 to now), 8 certificates, grouped skills, education and a recommendation. Light, dark and auto themes, no frameworks, GoatCounter visitor count, strict Content-Security-Policy. See [`baher-sallam/NOTES.md`](baher-sallam/NOTES.md).
 
 ## Visitor stats
 

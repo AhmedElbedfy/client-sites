@@ -4,7 +4,7 @@ One-page personal site for Baher Sallam (IT system administrator, Giza). Built i
 
 ## Design
 
-Redesigned on 23 Dec 2026 so it doesn't look like Ahmed Khaled's own site (dark navy, teal, terminal card, monospace labels) or its cobalt-and-lime redesign. This one is signal orange and warm black on white: a full-width orange hero with a drawn server rack, big key figures in a ruled row, rising steps for the career, a plain certificates table, and black square labels. No terminal, no monospace.
+Redesigned on 23 Dec 2026 so it doesn't look like Ahmed Khaled's own site (dark navy, teal, terminal card, monospace labels) or its cobalt-and-lime redesign. Ahmed then asked for the same layout in violet (23 Dec 2026): deep violet and ink on white, with pink buttons and pink rack LEDs, and pink as the accent in dark mode. Layout: a full-width violet hero with a drawn server rack, big key figures in a ruled row, rising steps for the career, a plain certificates table, and ink square labels. No terminal, no monospace.
 
 ## Files
 
@@ -14,7 +14,7 @@ Redesigned on 23 Dec 2026 so it doesn't look like Ahmed Khaled's own site (dark 
 | `assets/style.css` | Styles, light/dark/auto theme variables, responsive rules |
 | `assets/theme.js` | Applies the saved theme before first paint (loaded in `<head>`) |
 | `assets/main.js` | Theme toggle, mobile menu, scroll reveal, footer year |
-| `favicon.svg` | Orange server rack tab icon, also used on the repo index card |
+| `favicon.svg` | Violet server rack tab icon with pink LEDs, also used on the repo index card |
 
 ## Content sources
 
