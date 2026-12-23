@@ -1,4 +1,4 @@
-// Baher Sallam site: theme toggle, mobile menu, scroll reveal, career chart, footer year.
+// Baher Sallam site: theme toggle, mobile menu, scroll reveal, footer year.
 (function () {
   'use strict';
 
@@ -26,16 +26,6 @@
       btn.setAttribute('title', LABELS[mode]);
       btn.setAttribute('data-mode', mode);
     }
-  }
-
-  // "YYYY-MM" or "now" -> months since year 0.
-  function toMonths(v) {
-    if (v === 'now') {
-      var d = new Date();
-      return d.getFullYear() * 12 + d.getMonth() + 1;
-    }
-    var parts = String(v).split('-');
-    return parseInt(parts[0], 10) * 12 + (parseInt(parts[1], 10) - 1);
   }
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -86,23 +76,6 @@
       }, { threshold: 0.08 });
       document.querySelectorAll('.reveal').forEach(function (t) { io.observe(t); });
     }
-
-    // Career chart: place each segment and year tick on a shared time scale.
-    var now = toMonths('now');
-    document.querySelectorAll('[data-from]').forEach(function (track) {
-      var from = toMonths(track.getAttribute('data-from'));
-      var span = now - from;
-      if (span <= 0) { return; }
-      track.querySelectorAll('.seg').forEach(function (seg) {
-        var s = toMonths(seg.getAttribute('data-start'));
-        var e = toMonths(seg.getAttribute('data-end'));
-        seg.style.left = ((s - from) / span * 100) + '%';
-        seg.style.width = ((e - s) / span * 100) + '%';
-      });
-      track.querySelectorAll('[data-at]').forEach(function (tick) {
-        tick.style.left = ((toMonths(tick.getAttribute('data-at')) - from) / span * 100) + '%';
-      });
-    });
 
     // Footer year.
     var year = document.getElementById('year');
