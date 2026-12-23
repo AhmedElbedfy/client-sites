@@ -3,39 +3,68 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; connect-src https://ahmedelbedfy.goatcounter.com; img-src 'self' data: https://ahmedelbedfy.goatcounter.com; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://gc.zgo.at; connect-src https://ahmedelbedfy.goatcounter.com; img-src 'self' data: https://ahmedelbedfy.goatcounter.com; style-src 'self'; font-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#4b2fc7">
+  <meta name="theme-color" content="#4b2fc7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#110f1d" media="(prefers-color-scheme: dark)">
 
   <title>Baher Sallam | IT System Administrator</title>
   <meta name="description" content="Baher Sallam is an IT system administrator in Giza, Egypt, working at Miraco since January 2025. He works across Windows Server and Linux, Microsoft 365 and Azure, SQL Server and PowerShell automation, and was IT Supervisor at Abdullah Al-Othaim Markets.">
   <meta name="author" content="Baher Sallam">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://ahmedelbedfy.github.io/client-sites/baher-sallam/">
 
+  <!-- Icons -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Link previews (LinkedIn, WhatsApp, Facebook, X, Slack) -->
   <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Baher Sallam">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://ahmedelbedfy.github.io/client-sites/baher-sallam/">
   <meta property="og:title" content="Baher Sallam | IT System Administrator">
   <meta property="og:description" content="System Administrator at Miraco. Linux, Windows Server, Microsoft 365, Azure, SQL Server and PowerShell automation.">
-  <meta property="og:url" content="https://ahmedelbedfy.github.io/client-sites/baher-sallam/">
-  <meta name="twitter:card" content="summary">
-
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:image" content="https://ahmedelbedfy.github.io/client-sites/baher-sallam/img/share.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Baher Sallam, IT System Administrator in Giza, Egypt">
+  <meta property="profile:first_name" content="Baher">
+  <meta property="profile:last_name" content="Sallam">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Baher Sallam | IT System Administrator">
+  <meta name="twitter:description" content="System Administrator at Miraco. Linux, Windows Server, Microsoft 365, Azure, SQL Server and PowerShell automation.">
+  <meta name="twitter:image" content="https://ahmedelbedfy.github.io/client-sites/baher-sallam/img/share.png">
+  <meta name="twitter:image:alt" content="Baher Sallam, IT System Administrator in Giza, Egypt">
 
   <script src="assets/theme.js"></script>
   <link rel="stylesheet" href="assets/style.css">
 
+  <!-- Structured data for search engines. Facts copied from this page only.
+       A data block, not run as script, so the CSP doesn't need to allow it. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Baher Sallam",
-    "jobTitle": "System Administrator",
-    "worksFor": { "@type": "Organization", "name": "Miraco" },
-    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Al-Azhar University" },
-    "address": { "@type": "PostalAddress", "addressLocality": "Giza", "addressCountry": "EG" },
+    "@type": "ProfilePage",
     "url": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/",
-    "sameAs": ["https://www.linkedin.com/in/bahersallam/"],
-    "knowsAbout": ["Linux system administration", "Windows Server", "Active Directory", "Microsoft 365", "Microsoft Azure", "Microsoft SQL Server", "PowerShell", "Microsoft Defender XDR"]
+    "dateModified": "2026-12-23",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/#person",
+      "name": "Baher Sallam",
+      "jobTitle": "System Administrator",
+      "description": "IT system administrator in Giza, Egypt. Linux and Windows Server, Microsoft 365 and Azure, SQL Server and PowerShell automation.",
+      "image": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/img/share.png",
+      "worksFor": { "@type": "Organization", "name": "Miraco" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Al-Azhar University" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Giza", "addressCountry": "EG" },
+      "url": "https://ahmedelbedfy.github.io/client-sites/baher-sallam/",
+      "sameAs": ["https://www.linkedin.com/in/bahersallam/"],
+      "knowsAbout": ["Linux system administration", "Windows Server", "Active Directory", "Microsoft 365", "Microsoft Azure", "Microsoft SQL Server", "PowerShell", "Microsoft Defender XDR"]
+    }
   }
   </script>
 </head>
@@ -45,7 +74,7 @@
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="#top" aria-label="Baher Sallam, back to top">
+      <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true">BS</span>
         <span class="brand-name">Baher Sallam</span>
       </a>
@@ -96,7 +125,7 @@
             <div class="unit"><i class="led"></i><b>Windows Server</b><em>AD · RDP</em></div>
             <div class="unit"><i class="led"></i><b>Linux</b><em>Debian · RHEL · Arch</em></div>
             <div class="unit unit-tall"><i class="led"></i><b>SQL Server</b><em>databases</em><span class="vents"></span></div>
-            <div class="unit"><i class="led blink"></i><b>Azure</b><em>cloud</em></div>
+            <div class="unit"><i class="led"></i><b>Azure</b><em>cloud</em></div>
             <div class="unit"><i class="led"></i><b>Microsoft 365</b><em>Defender XDR</em></div>
             <div class="unit"><i class="led"></i><b>Hyper-V · VMware</b><em>Docker</em></div>
             <div class="unit"><i class="led"></i><b>PowerShell</b><em>automation</em></div>
@@ -111,9 +140,9 @@
       <div class="wrap">
         <ul class="fig-row">
           <li><strong>2023</strong><span>in IT since April</span></li>
-          <li><strong>3</strong><span>roles, from specialist to sysadmin</span></li>
-          <li><strong>8</strong><span>certificates and training badges</span></li>
-          <li><strong>52</strong><span>skills on LinkedIn</span></li>
+          <li><strong data-count="3">3</strong><span>roles, from specialist to sysadmin</span></li>
+          <li><strong data-count="8">8</strong><span>certificates and training badges</span></li>
+          <li><strong data-count="52">52</strong><span>skills on LinkedIn</span></li>
         </ul>
       </div>
     </section>
