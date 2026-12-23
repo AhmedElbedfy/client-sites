@@ -32,3 +32,7 @@ Nothing invented.
 - The CSP has no `'unsafe-inline'` and `default-src 'none'`. Don't add inline `<script>`, `style=""` attributes, `onclick`, web fonts or analytics without updating the CSP.
 - GitHub Pages can't send HTTP headers, so the CSP and referrer policy are meta tags. `frame-ancestors` and HSTS can't be set this way.
 - The theme choice is saved in `localStorage` under `hisham-cv-theme`.
+
+## Visitor stats
+
+- GoatCounter visitor stats (Dec 2026): one script tag at the end of `index.html`, counted in ahmedelbedfy.goatcounter.com. The CSP allows only `https://gc.zgo.at` (script) and `https://ahmedelbedfy.goatcounter.com` (connect, img) for it. To remove, delete the tag and those CSP entries.

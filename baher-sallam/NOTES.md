@@ -1,6 +1,6 @@
 # Baher Sallam site: notes
 
-One-page personal site for Baher Sallam (IT system administrator, Giza). Built in December 2026 from his LinkedIn profile. Plain HTML, CSS and JavaScript, no build step, no analytics.
+One-page personal site for Baher Sallam (IT system administrator, Giza). Built in December 2026 from his LinkedIn profile. Plain HTML, CSS and JavaScript, no build step. Visits are counted with GoatCounter (see below).
 
 ## Design
 
@@ -39,3 +39,7 @@ Only facts from his LinkedIn profile (read 23 Dec 2026): headline, location, Abo
 - The CSP has no `'unsafe-inline'`. Don't add inline `<script>`, `style=""` attributes or `onclick`. Put code in `assets/`.
 - GitHub Pages can't send HTTP headers, so the CSP and referrer policy are meta tags.
 - The theme choice is saved in `localStorage` under `baher-theme`.
+
+## Visitor stats
+
+- GoatCounter visitor stats (Dec 2026): one script tag at the end of `index.html`, counted in ahmedelbedfy.goatcounter.com. The CSP allows only `https://gc.zgo.at` (script) and `https://ahmedelbedfy.goatcounter.com` (connect, img) for it. To remove, delete the tag and those CSP entries.
