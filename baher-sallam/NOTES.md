@@ -2,6 +2,10 @@
 
 One-page personal site for Baher Sallam (IT system administrator, Giza). Built in December 2026 from his LinkedIn profile. Plain HTML, CSS and JavaScript, no build step, no analytics.
 
+## Design
+
+Redesigned on 23 Dec 2026 so it doesn't look like Ahmed Khaled's own site (dark navy, teal, terminal card, monospace labels) or its cobalt-and-lime redesign. This one is signal orange and warm black on white: a full-width orange hero with a drawn server rack, big key figures in a ruled row, rising steps for the career, a plain certificates table, and black square labels. No terminal, no monospace.
+
 ## Files
 
 | File | What it does |
@@ -9,8 +13,8 @@ One-page personal site for Baher Sallam (IT system administrator, Giza). Built i
 | `index.html` | All content and the Content-Security-Policy meta tag |
 | `assets/style.css` | Styles, light/dark/auto theme variables, responsive rules |
 | `assets/theme.js` | Applies the saved theme before first paint (loaded in `<head>`) |
-| `assets/main.js` | Theme toggle, mobile menu, scroll reveal, career chart placement, footer year |
-| `favicon.svg` | Dark terminal tab icon (`>` prompt and a "B"), also used on the repo index card |
+| `assets/main.js` | Theme toggle, mobile menu, scroll reveal, footer year |
+| `favicon.svg` | Orange server rack tab icon, also used on the repo index card |
 
 ## Content sources
 
@@ -25,8 +29,8 @@ Only facts from his LinkedIn profile (read 23 Dec 2026): headline, location, Abo
 
 ## How to change things
 
-- **New job:** add an `<li class="job">` at the top of `.timeline` in `#experience` and move `job--current` to it. In the career chart, add a `.chart-row` with a `<span class="seg ...">` whose `data-start` / `data-end` are `YYYY-MM` (or `now`), and change the old role's `data-end="now"` to its end month.
-- **New certificate:** add an `<article class="cred-card">` to `.cred-grid` and update the count in the hero stats.
+- **New job:** add an `<li class="step step-4 step-now">` at the end of `.steps` in `#experience`, remove `step-now` from the old one, and give `.step-4 .step-bar` a taller height and a colour in `assets/style.css` (desktop) plus a wider width (phone rules).
+- **New certificate:** add a `<tr>` to `.cert-table` and update the count in the key figures.
 - **Contact details or photo:** add them to `#contact` / the hero. Keep the CSP in mind (images must be local files).
 - **Colors:** edit the variables at the top of `assets/style.css` (the light block and both dark blocks).
 

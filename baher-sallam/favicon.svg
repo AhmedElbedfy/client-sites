@@ -1,6 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Baher Sallam terminal icon">
-  <rect width="64" height="64" rx="14" fill="#0b1f2a"/>
-  <path d="M14 22l10 9-10 9" fill="none" stroke="#2ee6a6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M29 22h9.5a5.5 5.5 0 0 1 0 11H29zM29 33h11a5.5 5.5 0 0 1 0 11H29z" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round"/>
-  <rect x="29" y="49" width="22" height="4" rx="2" fill="#2ee6a6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Baher Sallam server rack icon">
+  <rect width="64" height="64" rx="14" fill="#e8501c"/>
+  <rect x="13" y="12" width="38" height="11" rx="2.5" fill="#17130f"/>
+  <rect x="13" y="26.5" width="38" height="11" rx="2.5" fill="#17130f"/>
+  <rect x="13" y="41" width="38" height="11" rx="2.5" fill="#17130f"/>
+  <circle cx="19" cy="17.5" r="2" fill="#ffd23f"/>
+  <circle cx="19" cy="32" r="2" fill="#ffd23f"/>
+  <circle cx="19" cy="46.5" r="2" fill="#ffd23f"/>
+  <path d="M26 17.5h19M26 32h19M26 46.5h19" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
 </svg>
