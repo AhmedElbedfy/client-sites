@@ -20,6 +20,16 @@ Websites I built for clients. So far: three one-page personal websites for HR pr
 - **Hisham El-Amir:** one-page CV rebuilt in Dec 2026 from his LinkedIn profile. Career timeline (2016 to now), skills, publications, Leanpub books, projects, education, certifications and recommendations. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. Moved here from `frontend-portfolio/client-work/hisham-simple-cv`. See [`hisham-elamir/NOTES.md`](hisham-elamir/NOTES.md).
 - **Baher Sallam:** built in Dec 2026 from his LinkedIn profile. An orange hero with a drawn server rack, toolkit, rising career steps (2023 to now), 8 certificates, grouped skills, education and a recommendation. Light, dark and auto themes, no frameworks, no analytics, strict Content-Security-Policy. See [`baher-sallam/NOTES.md`](baher-sallam/NOTES.md).
 
+## Visitor stats
+
+Every site here, and the index page, counts visits with **GoatCounter** in the same dashboard as Ahmed's own sites (<https://ahmedelbedfy.goatcounter.com>). Each site shows under its own path, for example `/client-sites/ahmed-amr/`.
+
+- **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
+- **Bots:** GoatCounter ignores bots that say they are bots. A bot disguised as a normal browser can still be counted.
+- **Content-Security-Policy:** each site's CSP allows only `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com` on top of what it had.
+- **Google Analytics:** Ahmed Amr, Ahmed Amer and Mahmoud Taman still send stats to their existing Google Analytics properties as before.
+- **Remove:** delete the GoatCounter script tag at the end of the page and the GoatCounter entries in its CSP.
+
 ## Tech
 
 Plain HTML, CSS and a little JavaScript. No build step and no dependencies, so each folder can be opened straight in a browser or served by any static host.
