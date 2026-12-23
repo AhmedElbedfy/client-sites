@@ -1,4 +1,4 @@
-// Baher Sallam site: theme toggle, mobile menu, scroll reveal, footer year.
+// Baher Sallam site: theme toggle, mobile menu, scroll reveal, count-up figures, footer year.
 (function () {
   'use strict';
 
@@ -75,6 +75,35 @@
         });
       }, { threshold: 0.08 });
       document.querySelectorAll('.reveal').forEach(function (t) { io.observe(t); });
+
+      // Key figures count up from 0 the first time they show. The real number
+      // is in the HTML, so search engines, screen readers and visitors without
+      // JavaScript always get it.
+      var counters = document.querySelectorAll('[data-count]');
+      var countIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) { return; }
+          countIo.unobserve(entry.target);
+          countUp(entry.target);
+        });
+      }, { threshold: 0.6 });
+      counters.forEach(function (el) { countIo.observe(el); });
+    }
+
+    function countUp(el) {
+      var target = parseInt(el.getAttribute('data-count'), 10);
+      if (!(target > 0)) { return; }
+      var start = null;
+      var duration = 900;
+      function frame(now) {
+        if (start === null) { start = now; }
+        var t = Math.min((now - start) / duration, 1);
+        var eased = 1 - Math.pow(1 - t, 3);
+        el.textContent = String(Math.round(target * eased));
+        if (t < 1) { window.requestAnimationFrame(frame); }
+      }
+      el.textContent = '0';
+      window.requestAnimationFrame(frame);
     }
 
     // Footer year.
