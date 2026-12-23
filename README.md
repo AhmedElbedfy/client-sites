@@ -1,6 +1,6 @@
 # Client Sites
 
-Websites I built for clients. So far: three one-page personal websites for HR professionals, first built in 2024, and a CV site for an AI architect. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
+Websites I built for clients. So far: three one-page personal websites for HR professionals, first built in 2024, a CV site for an AI architect and a personal site for an IT system administrator. Each site lives in its own folder, with its own design, and keeps its full commit history from the original repo.
 
 **Live index:** https://ahmedelbedfy.github.io/client-sites/
 
@@ -10,6 +10,7 @@ Websites I built for clients. So far: three one-page personal websites for HR pr
 | Mahmoud Salah Taman | HR Business Partner | [Open](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/) | [`mahmoud-taman/`](mahmoud-taman) | Sep to Oct 2024 |
 | Ahmed Amer | Senior Talent Acquisition Specialist | [Open](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/) | [`ahmed-amer/`](ahmed-amer) | Aug to Sep 2024, rebuilt Dec 2026 |
 | Hisham El-Amir | AI Architect at Dubai Police | [Open](https://ahmedelbedfy.github.io/client-sites/hisham-elamir/) | [`hisham-elamir/`](hisham-elamir) | Rebuilt Dec 2026 |
+| Baher Sallam | IT System Administrator at Miraco | [Open](https://ahmedelbedfy.github.io/client-sites/baher-sallam/) | [`baher-sallam/`](baher-sallam) | Dec 2026 |
 
 ## What's in each site
 
@@ -17,6 +18,7 @@ Websites I built for clients. So far: three one-page personal websites for HR pr
 - **Mahmoud Salah Taman:** about, professional experience, services, skills and certifications, and colleague testimonials, with scroll animations.
 - **Ahmed Amer:** rebuilt in Dec 2026 from his LinkedIn profile. About, expertise, freelance services, a career path chart and timeline (2019 to now), education and certifications, hiring focus, recommendations and contact. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. See [`ahmed-amer/NOTES.md`](ahmed-amer/NOTES.md).
 - **Hisham El-Amir:** one-page CV rebuilt in Dec 2026 from his LinkedIn profile. Career timeline (2016 to now), skills, publications, Leanpub books, projects, education, certifications and recommendations. Light, dark and auto themes, no frameworks, strict Content-Security-Policy. Moved here from `frontend-portfolio/client-work/hisham-simple-cv`. See [`hisham-elamir/NOTES.md`](hisham-elamir/NOTES.md).
+- **Baher Sallam:** built in Dec 2026 from his LinkedIn profile. A terminal-style hero, toolkit, career chart and timeline (2023 to now), 8 certificates, grouped skills, education and a recommendation. Light, dark and auto themes, no frameworks, no analytics, strict Content-Security-Policy. See [`baher-sallam/NOTES.md`](baher-sallam/NOTES.md).
 
 ## Tech
 
@@ -31,7 +33,8 @@ client-sites/
 ├── ahmed-amr/          # was the amr-v1 repo
 ├── mahmoud-taman/      # was the Taman-v1 repo
 ├── ahmed-amer/         # was the HR-landing-page-v2 repo
-└── hisham-elamir/      # was frontend-portfolio/client-work/hisham-simple-cv
+├── hisham-elamir/      # was frontend-portfolio/client-work/hisham-simple-cv
+└── baher-sallam/       # new in Dec 2026
 ```
 
 ## Run locally
