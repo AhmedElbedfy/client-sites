@@ -1,0 +1,13 @@
+# Ahmed Amr
+
+> Personal page of Ahmed Amr, a Cairo-based recruitment specialist and recruitment trainer, freelance since November 2025.
+
+He spent four years at Teleperformance (TP) in Cairo, first recruiting for the company and then training new recruitment specialists. He holds the Canadian Chamber Human Resources Diploma. The page is plain HTML with no login and no forms.
+
+## Page
+
+- [Profile](https://ahmedelbedfy.github.io/client-sites/ahmed-amr/): about, what he does, experience, HR diploma, skills and contact
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/hrahmedamr/)

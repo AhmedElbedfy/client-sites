@@ -1,0 +1,13 @@
+# Baher Sallam
+
+> Personal page of Baher Sallam, an IT system administrator in Giza, Egypt, working at Miraco since January 2025.
+
+He works across Windows Server and Linux, Microsoft 365 and Azure, SQL Server and PowerShell automation, and was previously IT Supervisor at Abdullah Al-Othaim Markets. The page is plain HTML with no login and no forms.
+
+## Page
+
+- [Profile](https://ahmedelbedfy.github.io/client-sites/baher-sallam/): about, toolkit, experience, certificates, skills and contact
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/bahersallam/)
