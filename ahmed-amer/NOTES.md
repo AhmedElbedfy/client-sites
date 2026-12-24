@@ -11,7 +11,10 @@ One-page personal site for Ahmed Amer Abdelazim (talent acquisition, OD and trai
 | `assets/theme.js` | Applies the saved theme before first paint (loaded in `<head>`) |
 | `assets/main.js` | Theme toggle, mobile menu, scroll reveal, career bar sizing, footer year |
 | `assets/analytics.js` | Google Analytics config (same property as the 2024 site) |
-| `favicon.svg`, `images/favicon.ico`, `images/apple-touch-icon.png` | "HR." tab icon |
+| `favicon.svg`, `images/favicon.ico`, `images/apple-touch-icon.png`, `images/icon-192.png`, `images/icon-512.png` | "HR." tab icon, plus home-screen copies for iPhone, Android and the manifest |
+| `images/share.png` | 1200×630 link-preview card (LinkedIn, WhatsApp, X) in the site's colours and wording |
+| `site.webmanifest` | Name, colours and icons for "Add to home screen" |
+| `sitemap.xml` | One-URL sitemap to submit in Google Search Console |
 | `images/ahmed-amer.jpg`, `images/HR Ahmed Amer Logo.png` | Photo and logo. Keep the logo file name: the repo index page links it |
 
 ## Content sources
@@ -26,10 +29,26 @@ The CV button links to his LinkedIn profile, where the CV is featured. If a PDF 
 - **New job:** add an `<li>` at the top of the timeline in `#experience`, and a `<span class="seg ...">` at the end of `.career-bar` with `data-start` / `data-end` as `YYYY-MM` (or `now`). Move `data-end="now"` off the old role.
 - **Colors:** edit the variables at the top of `style.css` (both the light block and the two dark blocks).
 
+## Search, link previews and print (24 Dec 2026)
+
+Brought up to the same standard as the Hisham and Baher sites (23 Dec 2026).
+
+- **Head tags:** canonical URL, `robots`, light/dark `theme-color`, Open Graph and X card tags pointing at `images/share.png` (absolute URLs, because link-preview bots need them).
+- **Structured data:** a `ProfilePage` with the `Person` inside, built only from facts on the page. Check it with Google's Rich Results Test after a change.
+- **If something on the page changes** (job, title, description): update the `<title>`, `description`, `og:`/`twitter:` text, the JSON-LD (`jobTitle`, `worksFor`, `description`, `dateModified`), `sitemap.xml` `lastmod`, and redraw `images/share.png`.
+- **Redrawing the PNGs:** they were drawn with a Pillow script that copies `favicon.svg` shape by shape (Inter font for the card text). Any tool works; keep 1200×630 for the share card and 192/512 px for the icons. `apple-touch-icon.png` was already there and was left as it was.
+- **robots.txt:** GitHub Pages reads it only at the root of `ahmedelbedfy.github.io`, which is not this repo, so there is none here. Submit `sitemap.xml` in Search Console instead.
+- **Print:** `@media print` at the end of `assets/style.css` gives a black-on-white CV without the header and buttons, and prints the contact link addresses.
+
+## Accessibility (24 Dec 2026)
+
+- Text colours were checked against every background in both themes; all pass WCAG AA (4.5:1), so nothing changed.
+- The brand link's accessible name is now its visible text (no separate `aria-label`).
+
 ## Gotchas
 
-- The CSP has no `'unsafe-inline'`. Don't add inline `<script>`, `style=""` attributes or `onclick`. Put code in `assets/`.
-- GitHub Pages can't send HTTP headers, so the CSP and referrer policy are meta tags. `frame-ancestors` and HSTS can't be set this way.
+- The CSP is `default-src 'none'` with each kind of file allowed one by one (`manifest-src 'self'` is there for the manifest), and no `'unsafe-inline'`. Don't add inline `<script>`, `style=""` attributes or `onclick`. Put code in `assets/`.
+- GitHub Pages can't send HTTP headers, so the CSP and referrer policy are meta tags. `frame-ancestors`, HSTS and cache lifetimes need a host that sends headers.
 - If Google Analytics is removed, also drop the Google hosts from the CSP.
 
 ## Visitor stats

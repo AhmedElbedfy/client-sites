@@ -1,0 +1,26 @@
+{
+    "name": "Mahmoud Salah Taman | Senior Talent Management Specialist",
+    "short_name": "Mahmoud Taman",
+    "start_url": "./",
+    "scope": "./",
+    "display": "browser",
+    "background_color": "#fbfaf7",
+    "theme_color": "#14213d",
+    "icons": [
+        {
+            "src": "favicon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
