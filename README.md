@@ -32,6 +32,12 @@ Every site here, and the index page, counts visits with **GoatCounter** in the s
 - **Google Analytics:** Ahmed Amr, Ahmed Amer and Mahmoud Taman still send stats to their existing Google Analytics properties as before.
 - **Remove:** delete the GoatCounter script tag at the end of the page and the GoatCounter entries in its CSP.
 
+## AI agent checks
+
+Each site has an `llms.txt`, a short Markdown summary of the page for AI tools, written from the page's own content. Keep it in step when a page changes.
+
+Lighthouse's agentic browsing checks read `llms.txt` and `/.well-known/ard.json` from inside the page, so each site's CSP also allows `connect-src 'self'` (this same site). Outside hosts stay blocked. Lighthouse looks for those files at the root of `ahmedelbedfy.github.io`, not in these folders, so both checks show as not applicable rather than passed.
+
 ## Tech
 
 Plain HTML, CSS and a little JavaScript. No build step and no dependencies, so each folder can be opened straight in a browser or served by any static host.

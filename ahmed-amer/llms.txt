@@ -1,0 +1,13 @@
+# Ahmed Amer Abdelazim
+
+> Personal page of Ahmed Amer Abdelazim, a Senior Talent Acquisition Specialist at ELSEWEDY ELECTRIC in Giza, Egypt, focused on talent acquisition, technical recruiting, organizational development and training.
+
+He is an HR generalist with more than four years across the employee lifecycle. He also offers freelance recruiting, CV review, interview preparation and career coaching. The page is plain HTML with no login and no forms.
+
+## Page
+
+- [Profile](https://ahmedelbedfy.github.io/client-sites/ahmed-amer/): about, expertise, services, experience, hiring and contact
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/hrahmedamer/)

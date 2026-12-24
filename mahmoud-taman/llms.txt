@@ -1,0 +1,13 @@
+# Mahmoud Salah Taman
+
+> Personal page of Mahmoud Salah Taman, a Senior Talent Management Specialist at Information Technology Solutions (ITS) in Cairo, Egypt.
+
+He has 5+ years of HR experience in IT, manufacturing and retail: performance management and KPI design, talent management, organizational development, learning and development, HR business partnering and technical recruitment. The page is plain HTML with no login and no forms.
+
+## Page
+
+- [Profile](https://ahmedelbedfy.github.io/client-sites/mahmoud-taman/): about, expertise, services, experience, credentials and contact
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/mahmoud-salah-taman-793976115/)
