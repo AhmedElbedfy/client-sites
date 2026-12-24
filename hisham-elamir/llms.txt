@@ -1,0 +1,16 @@
+# Hisham El-Amir
+
+> Personal page of Hisham El-Amir, AI Architect at Dubai Police. A data scientist and ML engineer since 2016, and an author with Apress and Leanpub.
+
+He holds master's degrees from Nile University and Cairo University and was a Session Lead at Udacity. The page lists his experience, writing, education and certificates. It is plain HTML with no login and no forms.
+
+## Page
+
+- [Profile](https://ahmedelbedfy.github.io/client-sites/hisham-elamir/): experience, writing, education and certificates
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/hisham-elamir/)
+- [Tech blog](https://hishamelamir.github.io/)
+- [GitHub](https://github.com/HishamElamir)
+- [Books on Leanpub](https://leanpub.com/u/Hisham_Elamir)
