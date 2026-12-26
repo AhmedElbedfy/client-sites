@@ -68,4 +68,4 @@ All motion is CSS (`transform` and `opacity` only) plus one small count-up in `m
 ## Visitor stats
 
 - GoatCounter visitor stats (Dec 2026): one script tag at the end of `index.html`, counted in ahmedelbedfy.goatcounter.com. The CSP allows only `https://gc.zgo.at` (script) and `https://ahmedelbedfy.goatcounter.com` (connect, img) for it. To remove, delete the tag and those CSP entries.
-- Athar visitor stats (Dec 2026): one account script tag right after the GoatCounter one. The CSP allows `https://athar.ahmed-khaled-hussain.workers.dev` in `script-src` (`a.js`) and `connect-src` (the count).
+- Athar visitor stats (Dec 2026): one account script tag right after the GoatCounter one. The CSP allows `https://athar.elbedfy.workers.dev` in `script-src` (`a.js`) and `connect-src` (the count).
