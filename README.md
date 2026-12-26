@@ -32,6 +32,12 @@ Every site here, and the index page, counts visits with **GoatCounter** in the s
 - **Google Analytics:** Ahmed Amr, Ahmed Amer and Mahmoud Taman still send stats to their existing Google Analytics properties as before.
 - **Remove:** delete the GoatCounter script tag at the end of the page and the GoatCounter entries in its CSP.
 
+They also count visits with **Athar**, Ahmed's own cookie-less analytics app (<https://athar.ahmed-khaled-hussain.workers.dev>, sign in to see it), so he can show each client how their site does. The account script tag sits right after the GoatCounter tag, and visits show under the same paths.
+
+- **Privacy:** no cookies, no unique IDs and no fingerprinting. The script only reads one local setting, `athar-ignore`, which stops counting in your own browser.
+- **Content-Security-Policy:** each site's CSP allows `script-src` and `connect-src https://athar.ahmed-khaled-hussain.workers.dev`. The index page has no CSP.
+- **Remove:** delete the Athar script tag at the end of the page and the Athar entries in its CSP.
+
 ## AI agent checks
 
 Each site has an `llms.txt`, a short Markdown summary of the page for AI tools, written from the page's own content. Keep it in step when a page changes.
